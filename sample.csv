@@ -1,0 +1,16 @@
+student_id,name,age,city,course,marks,attendance,passed
+S001,Ravi,20,Lucknow,Python,78,92,True
+S002,Priya,21,Pune,Pandas,60,85,True
+S003,Aman,19,Haldwani,Python,90,96,True
+S004,Ankit,22,Delhi,SQL,54,68,False
+S005,Neha,20,Jaipur,Pandas,88,91,True
+S006,Karan,23,Noida,SQL,42,55,False
+S007,Sneha,21,Lucknow,Python,73,88,True
+S008,Arjun,20,Pune,SQL,65,74,True
+S009,Meera,19,Delhi,Pandas,95,98,True
+S010,Dev,22,Jaipur,Python,35,60,False
+S011,Isha,20,Noida,Pandas,82,89,True
+S012,Rahul,21,Haldwani,SQL,57,71,False
+S013,Pooja,23,Lucknow,Pandas,91,95,True
+S014,Vikram,19,Delhi,Python,69,80,True
+S015,Ananya,22,Pune,SQL,76,87,True

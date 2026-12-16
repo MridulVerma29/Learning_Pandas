@@ -1,0 +1,8 @@
+read_json("filename.json")
+.dataframe() --> to read data which is created in same file
+.to_csv() --> to save the data
+.info()
+.head() && .tail()
+.describe()
+.shape()
+.columns()
