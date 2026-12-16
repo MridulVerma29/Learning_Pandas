@@ -32,7 +32,7 @@ This repository contains my practice programs, examples, and experiments while l
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Pandas_.git
+   git clone https://github.com/YOUR_USERNAME/Learning_Pandas.git
    ```
 
 2. Navigate to the project folder:
